@@ -1,0 +1,1012 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1.2,
+  "line": "In this world,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 38 %"
+ },
+ {
+  "n": 2,
+  "id": "02_lone",
+  "t": 1.2,
+  "dur": 1.67,
+  "line": "every door opens somewhere else.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 40 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cass",
+  "t": 2.87,
+  "dur": 1.8,
+  "line": "You see, Cass opens his front door and",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 28 %"
+ },
+ {
+  "n": 4,
+  "id": "04_beach",
+  "t": 4.67,
+  "dur": 0.87,
+  "line": "gets a beach.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 5,
+  "id": "05_ned",
+  "t": 5.53,
+  "dur": 0.87,
+  "line": "Ned opens his and",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 6,
+  "id": "06_roof",
+  "t": 6.4,
+  "dur": 0.77,
+  "line": "gets a rooftop.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 7,
+  "id": "07_pike",
+  "t": 7.17,
+  "dur": 1.4,
+  "line": "Ms. Pike opens hers and",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 8,
+  "id": "08_soup",
+  "t": 8.57,
+  "dur": 1.2,
+  "line": "gets a stranger's soup.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_minds",
+  "t": 9.77,
+  "dur": 1.47,
+  "line": "Nobody minds, because you just",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 10,
+  "id": "10_keyturn",
+  "t": 11.23,
+  "dur": 0.7,
+  "line": "turn your key and",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 11,
+  "id": "11_land",
+  "t": 11.93,
+  "dur": 0.9,
+  "line": "see where you land.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 43 %"
+ },
+ {
+  "n": 12,
+  "id": "12_rule",
+  "t": 12.83,
+  "dur": 1.93,
+  "line": "And there's only one rule.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 13,
+  "id": "13_never",
+  "t": 14.77,
+  "dur": 1.6,
+  "line": "Never close a door behind you,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 14,
+  "id": "14_closed",
+  "t": 16.37,
+  "dur": 1.07,
+  "line": "because a closed door",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 15,
+  "id": "15_forgets",
+  "t": 17.43,
+  "dur": 1.43,
+  "line": "forgets where it sent you.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 16,
+  "id": "16_weird",
+  "t": 18.87,
+  "dur": 1.07,
+  "line": "But here's the weird part.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_home",
+  "t": 19.93,
+  "dur": 1.7,
+  "line": "Nobody ever gets home on purpose.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 18,
+  "id": "18_luck",
+  "t": 21.63,
+  "dur": 1.1,
+  "line": "It's always luck.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_me",
+  "t": 22.73,
+  "dur": 0.8,
+  "line": "I'm the kid with the",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 28 %"
+ },
+ {
+  "n": 20,
+  "id": "20_worst",
+  "t": 23.53,
+  "dur": 1.1,
+  "line": "worst key in town.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 21,
+  "id": "21_others",
+  "t": 24.63,
+  "dur": 1.6,
+  "line": "Every other key opens somewhere new,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 22,
+  "id": "22_mine",
+  "t": 26.23,
+  "dur": 1.37,
+  "line": "but mine opens one place,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 23,
+  "id": "23_closetname",
+  "t": 27.6,
+  "dur": 1.33,
+  "line": "the school broom closet.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 24,
+  "id": "24_front",
+  "t": 28.93,
+  "dur": 0.67,
+  "line": "Front door,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 25,
+  "id": "25_bakery",
+  "t": 29.6,
+  "dur": 0.8,
+  "line": "bakery door,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 26,
+  "id": "26_bath",
+  "t": 30.4,
+  "dur": 0.8,
+  "line": "bathroom door.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 27,
+  "id": "27_c1",
+  "t": 31.2,
+  "dur": 0.57,
+  "line": "Closet,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 37 %"
+ },
+ {
+  "n": 28,
+  "id": "28_c2",
+  "t": 31.77,
+  "dur": 0.5,
+  "line": "closet,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 41 %"
+ },
+ {
+  "n": 29,
+  "id": "29_c3",
+  "t": 32.27,
+  "dur": 0.7,
+  "line": "closet.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_brooms",
+  "t": 32.97,
+  "dur": 0.63,
+  "line": "Brooms,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 31,
+  "id": "31_mop",
+  "t": 33.6,
+  "dur": 0.4,
+  "line": "one mop",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 32,
+  "id": "32_bucket",
+  "t": 34,
+  "dur": 1.03,
+  "line": "and a bucket.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 33,
+  "id": "33_grandpa",
+  "t": 35.03,
+  "dur": 1.43,
+  "line": "Grandpa cut that key himself,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 34,
+  "id": "34_why",
+  "t": 36.47,
+  "dur": 1.6,
+  "line": "and he never says why.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 35,
+  "id": "35_closetcass",
+  "t": 38.07,
+  "dur": 0.93,
+  "line": "Cass calls me Closet.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 36,
+  "id": "36_everyone",
+  "t": 39,
+  "dur": 1.17,
+  "line": "Now everyone calls me Closet.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 37,
+  "id": "37_anywhere",
+  "t": 40.17,
+  "dur": 2.07,
+  "line": "He says I'm the only kid who has never been anywhere.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 38,
+  "id": "38_onething",
+  "t": 42.23,
+  "dur": 1.5,
+  "line": "Grandpa always says one thing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 39,
+  "id": "39_goodhome",
+  "t": 43.73,
+  "dur": 1.33,
+  "line": "A good door goes home.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 40,
+  "id": "40_kept",
+  "t": 45.07,
+  "dur": 1.2,
+  "line": "I just kept the key.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 41,
+  "id": "41_trip",
+  "t": 46.27,
+  "dur": 1.4,
+  "line": "Then came the school trip.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 38 %"
+ },
+ {
+  "n": 42,
+  "id": "42_pikeopens",
+  "t": 47.67,
+  "dur": 0.87,
+  "line": "Ms. Pike opened the",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 43,
+  "id": "43_bigdoor",
+  "t": 48.53,
+  "dur": 1.07,
+  "line": "big front door, and",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 44,
+  "id": "44_step",
+  "t": 49.6,
+  "dur": 1.13,
+  "line": "all thirty-one of us stepped",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 27 %"
+ },
+ {
+  "n": 45,
+  "id": "45_empty",
+  "t": 50.73,
+  "dur": 1.13,
+  "line": "into one empty field.",
+  "look": "DUSK_MAGENTA",
+  "set": "nightField",
+  "camera": "wide, whip-in, push-in 24 %"
+ },
+ {
+  "n": 46,
+  "id": "46_shut",
+  "t": 51.87,
+  "dur": 1.37,
+  "line": "The door shut behind us.",
+  "look": "DUSK_MAGENTA",
+  "set": "nightField",
+  "camera": "medium, push-in 20 %, shake"
+ },
+ {
+  "n": 47,
+  "id": "47_forgot",
+  "t": 53.23,
+  "dur": 1,
+  "line": "It forgot.",
+  "look": "DUSK_MAGENTA",
+  "set": "nightField",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 48,
+  "id": "48_sundown",
+  "t": 54.23,
+  "dur": 0.97,
+  "line": "The sun went down,",
+  "look": "DUSK_MAGENTA",
+  "set": "nightField",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 49,
+  "id": "49_cold",
+  "t": 55.2,
+  "dur": 1.2,
+  "line": "the grass turned cold, and",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 50,
+  "id": "50_nobody",
+  "t": 56.4,
+  "dur": 1.37,
+  "line": "nobody knew where we were.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 51,
+  "id": "51_kick",
+  "t": 57.77,
+  "dur": 0.9,
+  "line": "Cass kicked the door,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 52,
+  "id": "52_kicked",
+  "t": 58.67,
+  "dur": 0.73,
+  "line": "but it was only a",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %, shake"
+ },
+ {
+  "n": 53,
+  "id": "53_hay",
+  "t": 59.4,
+  "dur": 1.2,
+  "line": "door standing in the hay.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 54,
+  "id": "54_pikeall",
+  "t": 60.6,
+  "dur": 2,
+  "line": "Ms. Pike tried every old door in the field.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 55,
+  "id": "55_gotbeach",
+  "t": 62.6,
+  "dur": 0.83,
+  "line": "She got a beach,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 56,
+  "id": "56_gotkitchen",
+  "t": 63.43,
+  "dur": 0.7,
+  "line": "a kitchen and",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 57,
+  "id": "57_gotroof",
+  "t": 64.13,
+  "dur": 0.5,
+  "line": "a roof.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 22 %, shake"
+ },
+ {
+  "n": 58,
+  "id": "58_gus",
+  "t": 64.63,
+  "dur": 1.77,
+  "line": "And Big Gus tried to carry a door home,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 45 %"
+ },
+ {
+  "n": 59,
+  "id": "59_heavy",
+  "t": 66.4,
+  "dur": 1.63,
+  "line": "but it weighed more than the school.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 60,
+  "id": "60_holding",
+  "t": 68.03,
+  "dur": 1.17,
+  "line": "I wasn't trying anything, I was",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 61,
+  "id": "61_keyup",
+  "t": 69.2,
+  "dur": 0.83,
+  "line": "just holding my key.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 62,
+  "id": "62_nearest",
+  "t": 70.03,
+  "dur": 1.23,
+  "line": "So I turned it in the nearest door,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 63,
+  "id": "63_better",
+  "t": 71.27,
+  "dur": 0.8,
+  "line": "to feel better.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 64,
+  "id": "64_closetopen",
+  "t": 72.07,
+  "dur": 0.5,
+  "line": "Closet,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 65,
+  "id": "65_brooms2",
+  "t": 72.57,
+  "dur": 0.63,
+  "line": "brooms, one",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 66,
+  "id": "66_mop2",
+  "t": 73.2,
+  "dur": 0.37,
+  "line": "mop,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 67,
+  "id": "67_same",
+  "t": 73.57,
+  "dur": 0.8,
+  "line": "same as always.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 68,
+  "id": "68_groan",
+  "t": 74.37,
+  "dur": 1.17,
+  "line": "Everybody groaned, and",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 69,
+  "id": "69_laughed",
+  "t": 75.53,
+  "dur": 0.93,
+  "line": "Cass laughed.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 70,
+  "id": "70_saw",
+  "t": 76.47,
+  "dur": 0.97,
+  "line": "Then I saw it.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 71,
+  "id": "71_behind",
+  "t": 77.43,
+  "dur": 1.7,
+  "line": "Behind the mop was the school hallway,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 72,
+  "id": "72_clock",
+  "t": 79.13,
+  "dur": 1.53,
+  "line": "with the clock and the lights still on.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 73,
+  "id": "73_else",
+  "t": 80.67,
+  "dur": 1.1,
+  "line": "Everyone else's",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 26 %"
+ },
+ {
+  "n": 74,
+  "id": "74_elsewhere",
+  "t": 81.77,
+  "dur": 0.2,
+  "line": "door",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 75,
+  "id": "75_somewhere",
+  "t": 81.97,
+  "dur": 0.9,
+  "line": "goes somewhere else. Mine goes somewhere.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 76,
+  "id": "76_minehome",
+  "t": 82.87,
+  "dur": 1.17,
+  "line": "Mine goes home.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 77,
+  "id": "77_understood",
+  "t": 84.03,
+  "dur": 0.5,
+  "line": "That's when I",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 78,
+  "id": "78_grandpa2",
+  "t": 84.53,
+  "dur": 1.07,
+  "line": "understood Grandpa.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 79,
+  "id": "79_go",
+  "t": 85.6,
+  "dur": 0.37,
+  "line": "\"Go!\"",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 80,
+  "id": "80_yelled",
+  "t": 85.97,
+  "dur": 0.63,
+  "line": "I yelled.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 28 %, shake"
+ },
+ {
+  "n": 81,
+  "id": "81_moved",
+  "t": 86.6,
+  "dur": 0.8,
+  "line": "Nobody moved.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 82,
+  "id": "82_casswent",
+  "t": 87.4,
+  "dur": 0.97,
+  "line": "And Cass went first,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 83,
+  "id": "83_squeeze",
+  "t": 88.37,
+  "dur": 1.07,
+  "line": "squeezing past the mop.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 84,
+  "id": "84_pikethen",
+  "t": 89.43,
+  "dur": 0.83,
+  "line": "Then Ms. Pike,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 85,
+  "id": "85_gusbend",
+  "t": 90.27,
+  "dur": 1.67,
+  "line": "then Gus, bending in half.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 86,
+  "id": "86_twoatatime",
+  "t": 91.93,
+  "dur": 1.6,
+  "line": "The closet only fit two at a time,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 27 %"
+ },
+ {
+  "n": 87,
+  "id": "87_sixteen",
+  "t": 93.53,
+  "dur": 1.53,
+  "line": "so it took sixteen trips.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 88,
+  "id": "88_trip1",
+  "t": 95.07,
+  "dur": 0.4,
+  "line": "Squeeze,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 89,
+  "id": "89_trip2",
+  "t": 95.47,
+  "dur": 0.33,
+  "line": "squeeze,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 90,
+  "id": "90_trip3",
+  "t": 95.8,
+  "dur": 0.67,
+  "line": "squeeze.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 91,
+  "id": "91_last",
+  "t": 96.47,
+  "dur": 0.73,
+  "line": "I went last,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 92,
+  "id": "92_leftopen",
+  "t": 97.2,
+  "dur": 1.47,
+  "line": "and I left the door open behind me.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 93,
+  "id": "93_neverclose",
+  "t": 98.67,
+  "dur": 1.17,
+  "line": "I never close one.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 94,
+  "id": "94_cassword",
+  "t": 99.83,
+  "dur": 1.53,
+  "line": "Then Cass said one word,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 95,
+  "id": "95_thanks",
+  "t": 101.37,
+  "dur": 0.77,
+  "line": "\"Thanks.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 96,
+  "id": "96_line",
+  "t": 102.13,
+  "dur": 0.77,
+  "line": "Now the broom closet",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "wide, whip-in, push-in 38 %"
+ },
+ {
+  "n": 97,
+  "id": "97_morning",
+  "t": 102.9,
+  "dur": 1.43,
+  "line": "has a line every morning.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 98,
+  "id": "98_borrow",
+  "t": 104.33,
+  "dur": 0.93,
+  "line": "And everyone borrows my",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 99,
+  "id": "99_keyshot",
+  "t": 105.27,
+  "dur": 1.3,
+  "line": "key at least once.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 100,
+  "id": "100_stillcalls",
+  "t": 106.57,
+  "dur": 1.37,
+  "line": "Cass still calls me Closet.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 101,
+  "id": "101_please",
+  "t": 107.93,
+  "dur": 2.37,
+  "line": "Now he says please first.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ }
+]

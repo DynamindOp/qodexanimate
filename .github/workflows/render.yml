@@ -1,0 +1,39 @@
+name: Render door story
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install system libraries for Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 \
+            libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 \
+            libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2
+
+      - run: npm ci || npm install
+
+      - name: Render video
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts Final out/door-story.mp4 \
+            --props=projects/whistle/final.json \
+            --gl=swangle --crf=16 \
+            --concurrency=$(nproc) --timeout=180000
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: door-story-mp4
+          path: out/door-story.mp4
+          retention-days: 14
